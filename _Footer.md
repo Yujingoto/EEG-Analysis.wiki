@@ -1,3 +1,1 @@
-                                                                Written by Yujin Goto, NIPS
-
-
+                                                               ###  Written by Yujin Goto, NIPS
